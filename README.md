@@ -21,6 +21,10 @@ A free macOS menu bar **usage monitor for Codex and Claude Code**. Check remaini
 
 INMC is free. Provider subscriptions are separate. For the Claude Code connection, personal accounts need **Pro or Max**; Claude Free chat cannot authorize it. Codex needs a compatible account signed in on your Mac. [Read the usage limits guide](docs/USAGE-LIMITS.md) to compare remaining capacity, used percentages and tokens correctly.
 
+### Help test Codex on Mac
+
+Use Codex several times a week and sometimes pause work at the plan limit? Join a short test of the free Mac monitor by December 6, 2026. [See who can join and what to try](https://github.com/srluismiguelj/i-need-my-credits/issues/1).
+
 ## Try a free skill
 
 In INMC 0.3.81 and later, open **Skills** below your plan usage. Choose Codex or Claude Code, then scroll through the tasks and see what each produces. Open a card to copy the prompt or follow the worked example. The app’s [latest release notes](https://ineedmycredits.com/novedades) show where to find it.
